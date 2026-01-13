@@ -1,2 +1,4 @@
 venv
 .env
+developers_notes.txt
+hint.py
