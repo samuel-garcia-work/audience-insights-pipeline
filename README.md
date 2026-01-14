@@ -56,11 +56,13 @@ Before accessing the API, you need to authenticate using an API token. Create an
         Linux/OSX: ~/.kaggle/kaggle.json
         Windows: C:\Users&lt;Windows-username&gt;\.kaggle\kaggle.json
 
-**Configuration:** Create a .env file in the root directory and add your Kaggle credentials:
+**Configuration:** Make sure the permissions are set correctly to keep the file secure.
+
+Check connection has been succesful running this on your terminal:
 ```
-KAGGLE_USERNAME=your_username
-KAGGLE_KEY=your_api_key
+kaggle datasets list
 ```
+A list of the available datasets should appear.
 
 ### Running the Project
 
