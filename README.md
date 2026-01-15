@@ -1,9 +1,9 @@
 # audience-insights-pipeline
-Python 3.11 project for Junior Backend Engineer hiring process task.
+
 
 ## About The Project
 
-This is a simple Python tool that fetches the latest data from Kaggle via the official API. It parses CSV/JSON into Pandas Dataframes and plots this data into two graphs showing representative insights of Trending Youtube Videos.
+This is a simple Python tool that fetches the latest data from Kaggle via the official API. It parses CSV/JSON into Pandas Dataframes and plots this data into two graphs showing representative insights of Trending Youtube Videos in Great Britain.
 
 ### Technologies Used
 
@@ -32,11 +32,11 @@ This is a simple Python tool that fetches the latest data from Kaggle via the of
 
 ### Setup
 
-Use a virtual enviroment with:
+Use a virtual environment with:
 ```
 python -m venv venv
 ```
-Activate virtual enviroment:
+Activate virtual environment:
 ```
 source venv/bin/activate
 ```
@@ -45,10 +45,9 @@ Install requirements:
 pip install -r requirements.txt
 ```
 
-
 ### Kaggle API credentials
 
-Before accessing the API, you need to authenticate using an API token. Create and account and do this:
+Before accessing the API, you need to authenticate using an API token. Follow [Kaggle Account settings](https://www.kaggle.com/settings). Create and account and do this:
 
     Go to the 'Account' tab on your Kaggle profile.
     Click 'Create New Token'. This will download a file named kaggle.json containing your API credentials.
@@ -64,13 +63,30 @@ kaggle datasets list
 ```
 A list of the available datasets should appear.
 
-### Running the Project
+### pre-commit configuration
 
-Execute the main pipeline with:
+To ensure your code meets the requirements follow [this link](https://pre-commit.com/) to create a **.pre-commit-config.yaml** file at the root directory. Add all Dev / tooling dependencies to this configuration.
+
+To fix your code run:
 ```
-python main.py
+pre-commit run --all-files
 ```
+Run command one more time to see **Passed** for everything.
+
+### Testing Coverage
+
 Run the test suite with coverage:
 ```
-pytest --cov=src
+pytest --cov=src --cov-report=term-missing
 ```
+
+
+### Running the Project
+
+Execute the main pipeline at root directory with:
+```
+python src/main.py
+```
+### Visualizations
+
+Find "Top Trending Categories" and "Average View Count per Category" graphs in **output/graphs** directory.
