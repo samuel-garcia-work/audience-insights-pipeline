@@ -2,9 +2,9 @@ import os
 import zipfile
 from pathlib import Path
 
-from src.downloader import download_dataset
-from src.processor import process_data
-from src.visualizer import create_visualizations
+from downloader import download_dataset
+from processor import process_data
+from visualizer import create_visualizations
 
 
 def main():
