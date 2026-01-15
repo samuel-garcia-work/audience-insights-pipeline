@@ -2,4 +2,7 @@ venv
 .env
 developers_notes.txt
 hint.py
-_pycache_
+__pycache__
+.pytest_cache
+data
+.coverage
