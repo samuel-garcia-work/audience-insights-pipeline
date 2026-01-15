@@ -5,6 +5,7 @@ python-dotenv>=1.0,<2.0       # .env config
 
 # ─── Test dependencies ───────────────────────────────────────────────────
 pytest>=8.1,<9.0
+pytest-mock>=3.15
 pytest-cov>=5.0,<6.0
 factory-boy>=3.3,<4.0
 
